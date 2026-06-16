@@ -1,0 +1,11 @@
+var searchData=
+[
+  ['read_5fclient_0',['read_client',['../clients_8c.html#a7adcc42d899daf6ea953b62c61598b72',1,'read_client(int sd, struct client_node **ret_node, struct PRTP_packet **msg):&#160;clients.c'],['../clients_8h.html#a1faa24aa5c6c2288794ce287d1e47b05',1,'read_client(int sd, struct client_node **node, struct PRTP_packet **msg):&#160;clients.c']]],
+  ['read_5fclients_5fconfig_1',['read_clients_config',['../clients__config_8c.html#a38fd514829a3bba3ad64def6a900c107',1,'read_clients_config(char *filename):&#160;clients_config.c'],['../clients__config_8h.html#a38fd514829a3bba3ad64def6a900c107',1,'read_clients_config(char *filename):&#160;clients_config.c']]],
+  ['read_5fsensor_2',['read_sensor',['../sensors_8c.html#a40d85451e232fe0d10f44a244784575c',1,'read_sensor(int sd, struct sensor_node **ret_node):&#160;sensors.c'],['../sensors_8h.html#afb357b2a67f453b130eb7c6841ed6f3e',1,'read_sensor(int sd, struct sensor_node **sensor):&#160;sensors.c']]],
+  ['remove_5fclient_5fconfig_3',['remove_client_config',['../clients__config_8c.html#ab066dce7e64c8ce5ad939abd5eee4719',1,'remove_client_config(struct client_node *client):&#160;clients_config.c'],['../clients__config_8h.html#ab066dce7e64c8ce5ad939abd5eee4719',1,'remove_client_config(struct client_node *client):&#160;clients_config.c']]],
+  ['remove_5fclient_5fsubscriptions_4',['remove_client_subscriptions',['../subscriptions_8c.html#a9a576874c9f8e9dcbe34eb2228a7b91e',1,'remove_client_subscriptions(const struct client_node *client):&#160;subscriptions.c'],['../subscriptions_8h.html#a9a576874c9f8e9dcbe34eb2228a7b91e',1,'remove_client_subscriptions(const struct client_node *client):&#160;subscriptions.c']]],
+  ['remove_5fpending_5fsub_5frequest_5',['remove_pending_sub_request',['../client__module_8c.html#a6a56b732afacbf3b3a9550870a379486',1,'remove_pending_sub_request(struct iotmsg_node *node):&#160;client_module.c'],['../client__module_8h.html#a6a56b732afacbf3b3a9550870a379486',1,'remove_pending_sub_request(struct iotmsg_node *node):&#160;client_module.c']]],
+  ['remove_5fsensor_5fdump_6',['remove_sensor_dump',['../sensor__logger_8c.html#a9e3d2e386ac45803e9871ce4f4e5fe54',1,'sensor_logger.c']]],
+  ['remove_5fsensor_5flogger_7',['remove_sensor_logger',['../sensor__logger_8c.html#aa2cc43bce418eb74f98637ea7f33c401',1,'sensor_logger.c']]]
+];
